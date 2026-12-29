@@ -1,0 +1,106 @@
+[
+  {
+    "file": "limestone-diff.webp",
+    "asset": "rock_pitted_mossy",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_pitted_mossy/rock_pitted_mossy_diff_2k.jpg",
+    "license": "CC0-1.0",
+    "resolution": "2k",
+    "map": "Diffuse"
+  },
+  {
+    "file": "limestone-nor_gl.webp",
+    "asset": "rock_pitted_mossy",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_pitted_mossy/rock_pitted_mossy_nor_gl_2k.jpg",
+    "license": "CC0-1.0",
+    "resolution": "2k",
+    "map": "nor_gl"
+  },
+  {
+    "file": "limestone-arm.webp",
+    "asset": "rock_pitted_mossy",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_pitted_mossy/rock_pitted_mossy_arm_1k.jpg",
+    "license": "CC0-1.0",
+    "resolution": "1k",
+    "map": "arm"
+  },
+  {
+    "file": "wood-diff.webp",
+    "asset": "weathered_brown_planks",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_diff_1k.jpg",
+    "license": "CC0-1.0",
+    "resolution": "1k",
+    "map": "Diffuse"
+  },
+  {
+    "file": "wood-nor_gl.webp",
+    "asset": "weathered_brown_planks",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_nor_gl_1k.jpg",
+    "license": "CC0-1.0",
+    "resolution": "1k",
+    "map": "nor_gl"
+  },
+  {
+    "file": "wood-arm.webp",
+    "asset": "weathered_brown_planks",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_arm_1k.jpg",
+    "license": "CC0-1.0",
+    "resolution": "1k",
+    "map": "arm"
+  },
+  {
+    "file": "iron-diff.webp",
+    "asset": "rusty_metal",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal/rusty_metal_diff_1k.jpg",
+    "license": "CC0-1.0",
+    "resolution": "1k",
+    "map": "Diffuse"
+  },
+  {
+    "file": "iron-nor_gl.webp",
+    "asset": "rusty_metal",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal/rusty_metal_nor_gl_1k.jpg",
+    "license": "CC0-1.0",
+    "resolution": "1k",
+    "map": "nor_gl"
+  },
+  {
+    "file": "iron-arm.webp",
+    "asset": "rusty_metal",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal/rusty_metal_arm_1k.jpg",
+    "license": "CC0-1.0",
+    "resolution": "1k",
+    "map": "arm"
+  },
+  {
+    "file": "coral-diff.webp",
+    "asset": "coral_gravel",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coral_gravel/coral_gravel_diff_1k.jpg",
+    "license": "CC0-1.0",
+    "resolution": "1k",
+    "map": "Diffuse"
+  },
+  {
+    "file": "coral-nor_gl.webp",
+    "asset": "coral_gravel",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coral_gravel/coral_gravel_nor_gl_1k.jpg",
+    "license": "CC0-1.0",
+    "resolution": "1k",
+    "map": "nor_gl"
+  },
+  {
+    "file": "coral-arm.webp",
+    "asset": "coral_gravel",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coral_gravel/coral_gravel_arm_1k.jpg",
+    "license": "CC0-1.0",
+    "resolution": "1k",
+    "map": "arm"
+  },
+  {
+    "file": "sand-arm.webp",
+    "asset": "sand_01",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sand_01/sand_01_arm_1k.jpg",
+    "license": "CC0-1.0",
+    "resolution": "1k",
+    "map": "arm"
+  }
+]

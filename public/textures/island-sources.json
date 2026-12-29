@@ -1,0 +1,20 @@
+[
+  {
+    "file": "palm-diff.webp",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/palm_tree_bark/palm_tree_bark_diff_1k.jpg",
+    "asset": "palm_tree_bark",
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "palm-nor_gl.webp",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/palm_tree_bark/palm_tree_bark_nor_gl_1k.jpg",
+    "asset": "palm_tree_bark",
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "palm-arm.webp",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/palm_tree_bark/palm_tree_bark_arm_1k.jpg",
+    "asset": "palm_tree_bark",
+    "license": "CC0-1.0"
+  }
+]
